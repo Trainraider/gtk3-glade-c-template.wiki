@@ -25,7 +25,7 @@ It should look something like this:
 </gresources>
 ```
 There are other options such as compressing data like this:
-`<file compressed="true">>image.png</file>`
+`<file compressed="true">image.png</file>`
 More info [here.](https://developer.gnome.org/gio/stable/GResource.html)
 
 And that's it. The build system will take care of the rest.
