@@ -21,7 +21,7 @@ The following macros are available to the C source files:
               //  e.g. /com/gmail/johndoe/myapp
     COPYRIGHT //A copyright message e.g. "Copyright (c) 2021"
 
-When you edit the `TARGET`, there's one place where it isn't updated automatically: `window_main.glade`. You'll need to edit that file and replace `template_app` with your target name, otherwise your app may fail to load its icon when installed.
+When you edit the `TARGET`, there's one place where it isn't updated automatically: `window_main.glade`. You'll need to edit that file and replace `template_app` with your target name, otherwise your app may fail to load its icon when installed. In the Glade UI, this field can be found in the window_main's Icon Name field.
 ___
 #### To build the project, simply run:
 
