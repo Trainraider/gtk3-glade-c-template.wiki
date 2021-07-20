@@ -6,3 +6,5 @@ The project is meant to be an easy yet minimal starting point for any GTK+ 3 pro
 [Getting Started](https://github.com/Trainraider/gtk3-glade-c-template/wiki/Getting-Started)
 
 [Adding Resources](https://github.com/Trainraider/gtk3-glade-c-template/wiki/Adding-Resources)
+
+[Adding Source Files](https://github.com/Trainraider/gtk3-glade-c-template/wiki/Adding-Source-Files)
