@@ -1,5 +1,3 @@
-# Getting Started:
-
 GTK+ 3.0 library headers and Make are required to build this project. Glade is needed to edit the user interface. GCC or Clang is probably required. This hasn't been tested with Windows and probably isn't portable there yet.
 
 Debian or Ubuntu based linux distro:
